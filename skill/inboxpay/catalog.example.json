@@ -1,0 +1,14 @@
+{
+  "name": "Island Reef Tours",
+  "location": "Tobago",
+  "currency": "USD",
+  "deposit_pct": 50,
+  "signature": "Kim, Island Reef Tours",
+  "website": "https://example.com",
+  "policies": "Free cancellation up to 48 hours before. Cruise guests are always back 1 hour before all-aboard.",
+  "catalog": [
+    { "id": "reef", "name": "Glass-bottom boat & reef snorkel", "price": 45, "unit": "person", "duration": "3 hours", "includes": "snorkel gear, drinks" },
+    { "id": "island", "name": "Island highlights tour", "price": 85, "unit": "person", "duration": "6 hours", "includes": "waterfall, Fort King George, lunch" },
+    { "id": "private", "name": "Private upgrade (vehicle and guide just for your group)", "price": 120, "unit": "booking" }
+  ]
+}

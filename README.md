@@ -86,6 +86,12 @@ src/
   demo.js           fictional Tobago tour operator + sample emails
 ```
 
+## Use it as an AI agent skill
+
+`skill/inboxpay/` packages the same workflow as a SKILL.md skill for Claude Code, Codex, Cursor and other agents: the agent reads the email, `price.mjs` prices it strictly from your catalog, and `paypal-deposit.mjs` creates the PayPal deposit link once you approve. Copy the folder into your agent's skills directory (e.g. `~/.claude/skills/`).
+
+Want booking pages, deposits and card payments for Caribbean businesses without building it yourself? See [Vendah for developers](https://vendah.net/developers).
+
 ## License
 
 MIT
